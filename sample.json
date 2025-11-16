@@ -1,0 +1,32 @@
+[
+  {
+    "Title": "Urgent: Client A Follow-up Required",
+    "Summary": "The client confirmed the scope change and needs the updated proposal draft by end of day. Prioritize finalizing the Appendix 3 data today.",
+    "Type": "Client Email",
+    "Relevance_Score": 10
+  },
+  {
+    "Title": "New Trend in Q4 Market Analysis",
+    "Summary": "New data indicates a 15% shift towards edge computing in your primary sector. Review this paper's methodology for strategic planning next week.",
+    "Type": "Research Paper",
+    "Relevance_Score": 9
+  },
+  {
+    "Title": "Team Meeting Agenda Review",
+    "Summary": "Review the agenda for tomorrow's team meeting and prepare your input on project milestones.",
+    "Type": "Internal Memo",
+    "Relevance_Score": 8
+  },
+  {
+    "Title": "Software Update Notification",
+    "Summary": "A critical security update is available for your main development tool. Schedule installation for this evening.",
+    "Type": "System Alert",
+    "Relevance_Score": 7
+  },
+  {
+    "Title": "Industry Conference Invitation",
+    "Summary": "You've been invited to speak at the upcoming industry conference. Confirm your availability by Friday.",
+    "Type": "Event Invitation",
+    "Relevance_Score": 6
+  }
+]
